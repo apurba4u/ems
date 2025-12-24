@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+* {
+  color: #fff;
+}
+
+body {
+  background-color: #111;
+}
+
+#tasklist::-webkit-scrollbar {
+  display: none;
+}
+#test::-webkit-scrollbar {
+  display: none;
+}
+#test1::-webkit-scrollbar {
+  display: none;
+}
